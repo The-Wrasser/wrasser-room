@@ -1,44 +1,1234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>wrasser — launching soon</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>wrasser. — Custom Software Engineering &amp; Digital Products</title>
+  <meta name="description" content="wrasser. is a software engineering studio building custom web applications, mobile apps, cloud backends, and accessible design systems for growing teams." />
+  <meta property="og:title" content="wrasser. — Custom Software Engineering &amp; Digital Products" />
+  <meta property="og:description" content="Custom web applications, mobile products, and cloud systems engineered for speed, reliability, and long-term ownership." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='monospace' font-weight='700' font-size='18'%3EW%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <div class="grid">
-
-    <section class="panel">
-      <header class="mark">
-        <img src="assets/logo.gif" alt="wrasser" width="30" height="30">
+  <!-- Topbar -->
+  <header id="topbar">
+    <div class="topbar-left">
+      <a href="#top" class="brand" aria-label="wrasser home">
+        <span class="brand-logo-wrap"><img src="logo.gif" alt="wrasser. logo" class="brand-logo" /><span class="brand-mark is-hidden" aria-hidden="true">W</span></span>
         <span>wrasser</span>
-      </header>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta">Start a Project</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="mobileMenuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </div>
+  </header>
 
-      <div class="content">
-        <h1 class="wordmark">wrasser<span class="dot">.</span></h1>
-        <p class="status">Launching <b>soon</b></p>
-        <div class="rule"></div>
-        <a class="contact" href="mailto:thewrrasser@gmail.com">
-          <span>thewrrasser@gmail.com</span>
-          <svg class="arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-      </div>
-
-      <footer class="meta">est. 2026</footer>
-    </section>
-
-    <aside class="visual">
-      <img src="assets/bg.jpg" alt="A robotic hand and a human hand reaching toward each other, rendered in halftone dot style" loading="eager">
-    </aside>
-
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#work" class="mobile-nav-link">Selected Work</a></li>
+      <li><a href="#process" class="mobile-nav-link">Delivery Process</a></li>
+      <li><a href="#stack" class="mobile-nav-link">Tech Stack</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Start a Project</a></li>
+    </ul>
+    <div class="mobile-menu-footer">
+      <span>thewrasser@gmail.com</span>
+      <span>est. 2026 &middot; Remote Worldwide</span>
+    </div>
   </div>
 
+  <!-- Section 00: Hero (exact asymmetric 46 / 54 design) -->
+  <main id="top">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-left">
+        <div class="hero-spacer" aria-hidden="true"></div>
+
+        <div class="hero-core">
+          <h1 class="hero-wordmark">wrasser.</h1>
+          <p class="hero-status">Custom software &amp; <strong>product engineering</strong></p>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <div class="hero-actions">
+            <button type="button" class="copy-email-btn" id="heroCopyBtn" data-email="thewrasser@gmail.com">
+              <span>thewrasser@gmail.com</span>
+              <span class="copy-badge" id="heroCopyBadge">Copy</span>
+            </button>
+            <a href="#work" class="hero-jump">
+              <span>Explore selected work</span>
+              <span aria-hidden="true">&darr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <span>est. 2026</span>
+          <span>Web &middot; Cloud &middot; Systems</span>
+        </div>
+      </div>
+
+      <div class="hero-right" id="heroHalftonePanel">
+        <img
+          src="assets/hero-halftone.jpg"
+          alt="Monochrome halftone dot-matrix artwork with muted charcoal luminance"
+          class="hero-halftone-img"
+        />
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
+        <button
+          type="button"
+          class="focus-square"
+          id="gridToggleBtn"
+          aria-pressed="false"
+          aria-label="Toggle 40px architectural grid overlay"
+          title="Toggle 40px grid overlay"
+        ></button>
+        <div class="hero-coord" id="heroCoord">sys: online &middot; v1.0</div>
+      </div>
+    </section>
+
+    <!-- Section 01: Engineering Standards -->
+    <section class="band" id="standards">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">01 / Standards</div>
+          <div>
+            <h2 class="section-title">Engineering built for clarity and scale.</h2>
+            <p class="section-desc">
+              Every engagement ships with clean architecture, automated testing, and transparent milestones — without agency bloat or black-box dependencies.
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <span class="metric-num">01</span>
+            <div class="metric-val">SLA-Ready</div>
+            <div class="metric-label">Reliable Architecture</div>
+            <p class="metric-copy">Fault-tolerant cloud backends, automated backups, monitoring, and zero-downtime CI/CD deployments.</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-num">02</span>
+            <div class="metric-val">Fast UI</div>
+            <div class="metric-label">Performance-First Interfaces</div>
+            <p class="metric-copy">Core Web Vitals tuned, keyboard-accessible interfaces built to stay responsive under real production load.</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-num">03</span>
+            <div class="metric-val">100% IP</div>
+            <div class="metric-label">Full Code Ownership</div>
+            <p class="metric-copy">Your repository, your cloud accounts, clean documentation, and zero proprietary lock-in from day one.</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-num">04</span>
+            <div class="metric-val">Weekly</div>
+            <div class="metric-label">Ship &amp; Demo Cadence</div>
+            <p class="metric-copy">Testable staging builds and written progress notes every week so you always see working software.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Services -->
+    <section class="band" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">02 / Services</div>
+          <div>
+            <h2 class="section-title">End-to-end software delivery.</h2>
+            <p class="section-desc">
+              From zero-to-one MVP builds to modernizing legacy platforms, we cover the full product lifecycle with senior engineers.
+            </p>
+          </div>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="ledger-idx">01</div>
+            <div class="ledger-name">Web &amp; SaaS Applications</div>
+            <div class="ledger-desc">Full-stack customer portals, B2B SaaS platforms, admin dashboards, and billing integrations built for long-term maintainability.</div>
+            <div class="ledger-time">6&ndash;12 weeks</div>
+            <div class="ledger-action"><button type="button" class="ledger-link" data-scope-service="Web & SaaS Application">Scope this &rarr;</button></div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-idx">02</div>
+            <div class="ledger-name">Mobile App Development</div>
+            <div class="ledger-desc">Cross-platform iOS &amp; Android apps with smooth native feel, offline-first storage, push notifications, and store release support.</div>
+            <div class="ledger-time">8&ndash;14 weeks</div>
+            <div class="ledger-action"><button type="button" class="ledger-link" data-scope-service="Mobile Application">Scope this &rarr;</button></div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-idx">03</div>
+            <div class="ledger-name">Backend, APIs &amp; Cloud</div>
+            <div class="ledger-desc">High-throughput REST/GraphQL APIs, PostgreSQL schema design, third-party integrations, containerization, and cloud DevOps.</div>
+            <div class="ledger-time">4&ndash;8 weeks</div>
+            <div class="ledger-action"><button type="button" class="ledger-link" data-scope-service="Backend, API & Cloud">Scope this &rarr;</button></div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-idx">04</div>
+            <div class="ledger-name">UI/UX &amp; Design Systems</div>
+            <div class="ledger-desc">Product UX flows, interactive prototypes, and WCAG-accessible component libraries that keep engineering teams shipping fast.</div>
+            <div class="ledger-time">3&ndash;6 weeks</div>
+            <div class="ledger-action"><button type="button" class="ledger-link" data-scope-service="UI/UX & Design System">Scope this &rarr;</button></div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-idx">05</div>
+            <div class="ledger-name">AI Workflows &amp; Audits</div>
+            <div class="ledger-desc">Practical LLM integrations, document/workflow automation, plus focused code, security, and performance audits for existing apps.</div>
+            <div class="ledger-time">2&ndash;5 weeks</div>
+            <div class="ledger-action"><button type="button" class="ledger-link" data-scope-service="AI Integration / Audit">Scope this &rarr;</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Selected Work -->
+    <section class="band" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">03 / Selected Work</div>
+          <div>
+            <h2 class="section-title">Client systems &amp; shipped architectures.</h2>
+            <p class="section-desc">
+              Representative case studies illustrating how we solve real operational, infrastructure, mobile, and interface challenges. Click any project to inspect the full technical breakdown.
+            </p>
+          </div>
+        </div>
+
+        <div class="work-toolbar">
+          <div class="filter-group" id="workFilters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="Web Apps">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="Cloud & API">Cloud &amp; API</button>
+            <button type="button" class="filter-btn" data-filter="Mobile">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="Design Systems">Design Systems</button>
+          </div>
+          <div class="work-count" id="workCount">Showing 4 of 4</div>
+        </div>
+
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 04: Dark Band — Process, Engagement Models & Tech Stack -->
+    <section class="band dark-band" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">04 / Process &amp; Stack</div>
+          <div>
+            <h2 class="section-title">Predictable delivery, modern production stack.</h2>
+            <p class="section-desc">
+              No black-box timelines. Every project follows a four-stage cadence with clear deliverables, direct engineer access, and battle-tested open-source tools.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4-Phase Process -->
+        <div class="process-layout">
+          <div class="phase-list" id="phaseList" role="tablist" aria-label="Delivery phases"></div>
+          <div class="phase-detail" id="phaseDetail"></div>
+        </div>
+
+        <!-- Engagement Models -->
+        <div class="engagement-box">
+          <div class="engagement-top">
+            <div>
+              <div class="mono" style="font-size:0.72rem; color:var(--dark-muted); text-transform:uppercase;">Engagement Models</div>
+              <h3 style="font-family:var(--font-display); font-size:1.35rem; margin-top:4px;">Flexible ways to work with wrasser.</h3>
+            </div>
+            <div class="engagement-tabs" id="engagementTabs">
+              <button type="button" class="dark-tab active" data-model="fixed">Fixed-Scope Project</button>
+              <button type="button" class="dark-tab" data-model="dedicated">Dedicated Team</button>
+              <button type="button" class="dark-tab" data-model="retainer">Technical Retainer</button>
+            </div>
+          </div>
+          <div class="engagement-body" id="engagementBody"></div>
+        </div>
+
+        <!-- Tech Stack Matrix -->
+        <div id="stack">
+          <div class="stack-header">
+            <div>
+              <div class="mono" style="font-size:0.72rem; color:var(--dark-muted); text-transform:uppercase;">Production Capabilities</div>
+              <h3 style="font-family:var(--font-display); font-size:1.55rem; margin-top:4px;">Core Technology Stack</h3>
+            </div>
+            <div class="engagement-tabs" id="stackFilters">
+              <button type="button" class="dark-tab active" data-stack="all">All</button>
+              <button type="button" class="dark-tab" data-stack="Frontend">Frontend</button>
+              <button type="button" class="dark-tab" data-stack="Backend">Backend</button>
+              <button type="button" class="dark-tab" data-stack="Mobile">Mobile</button>
+              <button type="button" class="dark-tab" data-stack="Cloud & DevOps">Cloud &amp; DevOps</button>
+              <button type="button" class="dark-tab" data-stack="Data & AI">Data &amp; AI</button>
+            </div>
+          </div>
+          <div class="stack-grid" id="stackGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: About & Guarantees -->
+    <section class="band" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">05 / About</div>
+          <div>
+            <h2 class="section-title">Senior-led engineering, direct communication.</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              <strong>wrasser.</strong> is an independent software house founded in 2026 to help startups, product teams, and growing businesses ship durable software without layers of account managers or bloated agency overhead.
+            </p>
+            <p>
+              When you work with us, you talk directly to the engineers designing your database schema, writing your APIs, and refining your UI. We prioritize readable code, realistic schedules, and clean handovers so your internal team can own and extend everything we build.
+            </p>
+            <div class="about-facts">
+              <div class="fact-box">
+                <div class="fact-k">Operating Model</div>
+                <div class="fact-v">Remote-First Worldwide</div>
+              </div>
+              <div class="fact-box">
+                <div class="fact-k">Timezone Overlap</div>
+                <div class="fact-v">EU &middot; UK &middot; US East &middot; APAC</div>
+              </div>
+              <div class="fact-box">
+                <div class="fact-k">Communication</div>
+                <div class="fact-v">Slack / Linear / GitHub</div>
+              </div>
+              <div class="fact-box">
+                <div class="fact-k">Founded</div>
+                <div class="fact-v">2026</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="guarantees-grid">
+            <article class="guarantee-card">
+              <span class="mono" style="font-size:0.72rem; color:var(--ink-subtle);">G-01</span>
+              <h3>NDA &amp; Full IP Transfer</h3>
+              <p>Mutual NDA available before discovery. Upon milestone completion, 100% of source code and design assets belong to your organization.</p>
+            </article>
+            <article class="guarantee-card">
+              <span class="mono" style="font-size:0.72rem; color:var(--ink-subtle);">G-02</span>
+              <h3>Live Repo Visibility</h3>
+              <p>Every commit, pull request, and issue lives in your GitHub or GitLab organization from week one — never hidden until launch day.</p>
+            </article>
+            <article class="guarantee-card">
+              <span class="mono" style="font-size:0.72rem; color:var(--ink-subtle);">G-03</span>
+              <h3>Automated Testing &amp; QA</h3>
+              <p>End-to-end tests, strict TypeScript/static typing, and CI checks guard critical business flows before code reaches production.</p>
+            </article>
+            <article class="guarantee-card">
+              <span class="mono" style="font-size:0.72rem; color:var(--ink-subtle);">G-04</span>
+              <h3>Post-Launch Support</h3>
+              <p>Every project includes a stabilization window after launch, with optional ongoing retainers for new features and infrastructure upkeep.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Contact -->
+    <section class="band" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">06 / Contact</div>
+          <div>
+            <h2 class="section-title">Start a project with wrasser.</h2>
+            <p class="section-desc">
+              Share your goals, timeline, and rough scope. We reply within 1 business day with clarifying questions, an initial technical approach, and a link to schedule a 30-minute discovery call.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-channels">
+              <div class="channel-card">
+                <div>
+                  <div class="channel-label">Direct Email</div>
+                  <div class="channel-val">thewrasser@gmail.com</div>
+                </div>
+                <button type="button" id="contactCopyEmail" class="btn btn-secondary btn-sm" data-email="thewrasser@gmail.com">Copy Email</button>
+              </div>
+              <div class="channel-card">
+                <div>
+                  <div class="channel-label">Discovery Call</div>
+                  <div class="channel-val">30-min Technical Scoping</div>
+                </div>
+                <button type="button" id="openCallModalBtn" class="btn btn-primary btn-sm">Request Slot</button>
+              </div>
+              <div class="channel-card">
+                <div>
+                  <div class="channel-label">Availability</div>
+                  <div class="channel-val">Open for new engagements</div>
+                </div>
+                <span class="mono" style="font-size:0.74rem; color:var(--ink-muted);">Remote Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="clientName">Your Name *</label>
+                  <input type="text" id="clientName" name="name" placeholder="Alex Morgan" required />
+                </div>
+                <div class="field">
+                  <label for="clientEmail">Work Email *</label>
+                  <input type="email" id="clientEmail" name="email" placeholder="alex@company.com" required />
+                </div>
+                <div class="field">
+                  <label for="projectType">Project Type</label>
+                  <select id="projectType" name="projectType">
+                    <option value="Web & SaaS Application">Web &amp; SaaS Application</option>
+                    <option value="Mobile Application">Mobile Application</option>
+                    <option value="Backend, API & Cloud">Backend, API &amp; Cloud</option>
+                    <option value="UI/UX & Design System">UI/UX &amp; Design System</option>
+                    <option value="AI Integration / Audit">AI Integration / Audit</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="engagementModel">Engagement Model</label>
+                  <select id="engagementModel" name="engagementModel">
+                    <option value="Fixed-Scope Project">Fixed-Scope Project</option>
+                    <option value="Dedicated Team">Dedicated Team</option>
+                    <option value="Technical Retainer">Technical Retainer</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="budgetRange">Estimated Budget</label>
+                  <select id="budgetRange" name="budget">
+                    <option value="Under $10k">Under $10k</option>
+                    <option value="$10k – $25k" selected>$10k &ndash; $25k</option>
+                    <option value="$25k – $50k">$25k &ndash; $50k</option>
+                    <option value="$50k+">$50k+</option>
+                    <option value="To be discussed">To be discussed</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="timeline">Target Timeline</label>
+                  <select id="timeline" name="timeline">
+                    <option value="ASAP (this month)">ASAP (this month)</option>
+                    <option value="Within 1–2 months" selected>Within 1&ndash;2 months</option>
+                    <option value="Next quarter">Next quarter</option>
+                    <option value="Flexible">Flexible</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="projectBrief">Project Brief * (min. 10 characters)</label>
+                  <textarea id="projectBrief" name="brief" placeholder="Tell us what you're building, key features, or any existing systems we'll integrate with..." required></textarea>
+                </div>
+              </div>
+              <div class="form-footer">
+                <span class="form-note">Protected by mutual NDA upon request.</span>
+                <button type="submit" id="submitBtn" class="btn btn-primary">Send Project Inquiry &rarr;</button>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom:12px;">
+            <span class="brand-logo-wrap"><img src="logo.gif" alt="wrasser. logo" class="brand-logo" /><span class="brand-mark is-hidden" aria-hidden="true">W</span></span>
+            <span>wrasser.</span>
+          </div>
+          <p style="font-size:0.88rem; color:var(--ink-muted); max-width:34ch;">
+            Software engineering &amp; interface systems studio building reliable web, mobile, and cloud products.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-list">
+            <li><a href="#top">Top &uarr;</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#process">Process &amp; Stack</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect &amp; Legal</h4>
+          <ul class="footer-list">
+            <li><a href="mailto:thewrasser@gmail.com">thewrasser@gmail.com</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
+            <li><button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-legal="terms">Terms of Service</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 wrasser. All rights reserved.</span>
+        <span>Software Engineering &amp; Digital Products</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="mono" id="modalMeta" style="font-size:0.74rem; color:var(--ink-subtle);"></div>
+          <h3 id="modalTitle" style="font-family:var(--font-display); font-size:1.6rem; margin-top:4px; letter-spacing:-0.025em;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="closeProjectModal">Close [Esc]</button>
+      </div>
+      <img id="modalImage" src="" alt="" style="width:100%; aspect-ratio:16/9; object-fit:cover; border:1px solid var(--border);" />
+      <div class="modal-sections">
+        <div class="modal-block">
+          <h4>The Problem</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Our Solution</h4>
+          <p id="modalSolution"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Architecture &amp; Stack</h4>
+          <p id="modalStack"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Key Deliverables</h4>
+          <p id="modalDeliverables"></p>
+        </div>
+        <div class="modal-block full">
+          <h4>Operational Impact</h4>
+          <p id="modalOutcome"></p>
+        </div>
+      </div>
+      <div style="margin-top:20px; display:flex; justify-content:flex-end; gap:12px;">
+        <button type="button" class="btn btn-primary" id="modalStartSimilar">Build Something Similar &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Discovery Call Modal -->
+  <div class="modal-backdrop" id="callModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="callModalTitle">
+    <div class="modal-box" style="max-width:520px;">
+      <div class="modal-header">
+        <div>
+          <div class="mono" style="font-size:0.72rem; color:var(--ink-subtle);">30-MIN SCOPING CALL</div>
+          <h3 id="callModalTitle" style="font-family:var(--font-display); font-size:1.4rem; margin-top:4px;">Request a Discovery Slot</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeCallModal">Close</button>
+      </div>
+      <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:16px;">
+        Pick your preferred time window and we'll pre-fill your inquiry form so we can send a calendar invite right away.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:10px;" id="callSlots">
+        <button type="button" class="btn btn-secondary" data-slot="Weekday Morning (09:00–12:00 UTC)">Weekday Morning (09:00&ndash;12:00 UTC)</button>
+        <button type="button" class="btn btn-secondary" data-slot="Weekday Afternoon (13:00–17:00 UTC)">Weekday Afternoon (13:00&ndash;17:00 UTC)</button>
+        <button type="button" class="btn btn-secondary" data-slot="Weekday Evening (17:00–20:00 UTC)">Weekday Evening (17:00&ndash;20:00 UTC)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-box" style="max-width:600px;">
+      <div class="modal-header">
+        <h3 id="legalModalTitle" style="font-family:var(--font-display); font-size:1.4rem;">Legal</h3>
+        <button type="button" class="modal-close" id="closeLegalModal">Close</button>
+      </div>
+      <div id="legalModalBody" style="font-size:0.9rem; color:var(--ink-strong); display:flex; flex-direction:column; gap:12px; line-height:1.6;"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ============================================================
+      // CONFIGURATION: Paste your live Formspree or Web3Forms URL
+      // e.g. 'https://formspree.io/f/your_form_id'
+      // Leave empty ('') to use the built-in mailto + copy fallback.
+      // ============================================================
+      const FORM_ENDPOINT = '';
+      const CONTACT_EMAIL = 'thewrasser@gmail.com';
+
+      // --- Logo.gif with W-mark placeholder fallback ---
+      document.querySelectorAll('.brand-logo-wrap').forEach((wrap) => {
+        const img = wrap.querySelector('.brand-logo');
+        const fallback = wrap.querySelector('.brand-mark');
+        if (!img || !fallback) return;
+        const showFallback = () => {
+          img.classList.add('is-hidden');
+          fallback.classList.remove('is-hidden');
+        };
+        img.addEventListener('error', showFallback);
+        if (img.complete && img.naturalWidth === 0) {
+          showFallback();
+        }
+      });
+
+      // --- Data: Representative Case Studies ---
+      const PROJECTS = [
+        {
+          id: 'ops-portal',
+          index: '01',
+          category: 'Web Apps',
+          serviceMatch: 'Web & SaaS Application',
+          title: 'B2B Operations & Billing Portal',
+          tag: 'Representative Case Study',
+          summary: 'Multi-tenant operations dashboard with role-based permissions, automated invoicing, and live usage metering.',
+          stack: 'Next.js · TypeScript · PostgreSQL · Stripe',
+          metric: 'Unified billing & ops',
+          image: 'assets/work-ops-portal.jpg',
+          problem: 'Operations teams were reconciling client usage across spreadsheets and manual invoices, causing billing delays and limited visibility for enterprise customers.',
+          solution: 'Engineered a multi-tenant web portal with granular RBAC, automated Stripe subscription/usage billing, and auditable activity logs.',
+          deliverables: 'Full-stack Next.js app, PostgreSQL schema & migrations, Stripe webhook sync, Playwright E2E suite, deployment runbook.',
+          outcome: 'Replaced fragmented spreadsheet workflows with a single self-serve portal and automated monthly billing reconciliation.'
+        },
+        {
+          id: 'event-engine',
+          index: '02',
+          category: 'Cloud & API',
+          serviceMatch: 'Backend, API & Cloud',
+          title: 'High-Throughput Event & Webhook Engine',
+          tag: 'Representative Case Study',
+          summary: 'Resilient API gateway and webhook delivery service with automatic retries, dead-letter queues, and signature verification.',
+          stack: 'Go · Redis · PostgreSQL · Docker',
+          metric: 'Zero-downtime deploys',
+          image: 'assets/work-event-engine.jpg',
+          problem: 'Spikes in third-party partner traffic caused dropped webhook events and made failed deliveries difficult for engineering teams to replay.',
+          solution: 'Built a stateless Go ingestion layer backed by Redis queues, exponential backoff retries, HMAC payload signing, and an operator replay console.',
+          deliverables: 'Go microservices, Docker & CI/CD pipelines, OpenAPI specification, observability dashboards, load-testing scripts.',
+          outcome: 'Delivered predictable webhook delivery under burst loads with full visibility into delivery status and one-click event replay.'
+        },
+        {
+          id: 'field-mobile',
+          index: '03',
+          category: 'Mobile',
+          serviceMatch: 'Mobile Application',
+          title: 'Field Service & Inventory Mobile App',
+          tag: 'Representative Case Study',
+          summary: 'Cross-platform iOS and Android app engineered for offline-first job checklists, barcode scanning, and background sync.',
+          stack: 'React Native · TypeScript · SQLite · GraphQL',
+          metric: 'Offline-first sync',
+          image: 'assets/work-field-mobile.jpg',
+          problem: 'Field technicians working in low-connectivity warehouses and job sites lost form progress and had to re-enter inspection notes manually.',
+          solution: 'Designed a local-first React Native client using SQLite with deterministic conflict resolution, photo compression, and automatic sync on reconnect.',
+          deliverables: 'iOS & Android builds, GraphQL sync API, local persistence layer, App Store & Play Store release configuration.',
+          outcome: 'Enabled uninterrupted field reporting regardless of signal strength and eliminated end-of-day manual data entry.'
+        },
+        {
+          id: 'design-system',
+          index: '04',
+          category: 'Design Systems',
+          serviceMatch: 'UI/UX & Design System',
+          title: 'Multi-Brand Accessible UI Component Library',
+          tag: 'Representative Case Study',
+          summary: 'Token-driven component library supporting multiple product themes with strict WCAG AA/AAA keyboard and screen-reader compliance.',
+          stack: 'React · CSS Tokens · Storybook · Playwright',
+          metric: 'WCAG AA/AAA ready',
+          image: 'assets/work-design-system.jpg',
+          problem: 'Multiple product squads were rebuilding buttons, tables, and modals independently, creating inconsistent UX and accessibility regressions.',
+          solution: 'Created a shared token architecture and 40+ accessible React primitives documented in Storybook with automated visual regression testing.',
+          deliverables: 'Versioned npm package, CSS design tokens, Storybook documentation, accessibility audit checklist, migration guide.',
+          outcome: 'Accelerated frontend feature delivery across squads while ensuring consistent keyboard navigation and contrast compliance.'
+        }
+      ];
+
+      // --- Data: 4-Phase Process ---
+      const PHASES = [
+        {
+          num: '01',
+          name: 'Discovery & Scope',
+          duration: 'Week 1',
+          summary: 'We align on business goals, user workflows, technical constraints, and edge cases before writing production code.',
+          deliverables: ['Technical Architecture Brief', 'Milestone & Sprint Roadmap', 'Fixed or Capped Estimate', 'Risk & Dependency Checklist']
+        },
+        {
+          num: '02',
+          name: 'Architecture & UX',
+          duration: 'Weeks 2–3',
+          summary: 'We design the data model, API contracts, and clickable UI flows so stakeholders validate the product early.',
+          deliverables: ['Interactive Wireframes / UI', 'Database & API Schema', 'Cloud Infrastructure Plan', 'Repository & CI Setup']
+        },
+        {
+          num: '03',
+          name: 'Sprint Engineering',
+          duration: 'Weekly Cycles',
+          summary: 'Senior engineers build in focused weekly sprints with live staging links, automated tests, and async written updates.',
+          deliverables: ['Weekly Staging Deployments', 'Automated Unit & E2E Tests', 'Clean Pull Requests in Your Repo', 'Weekly Demo & Priority Review']
+        },
+        {
+          num: '04',
+          name: 'Launch & Handover',
+          duration: 'Final Week + SLA',
+          summary: 'We manage production rollout, monitoring, documentation, and team walkthroughs so you own the system cleanly.',
+          deliverables: ['Zero-Downtime Production Launch', 'Monitoring & Alerting Setup', 'Architecture & Runbook Docs', 'Post-Launch Stabilization Window']
+        }
+      ];
+
+      // --- Data: Engagement Models ---
+      const ENGAGEMENTS = {
+        fixed: {
+          title: 'Fixed-Scope Project',
+          label: 'Fixed-Scope Project',
+          desc: 'Ideal for MVPs, standalone web/mobile apps, or clearly defined system rebuilds. We lock in scope, milestones, and budget upfront.',
+          bestFor: 'MVPs & defined builds',
+          billing: 'Milestone-based',
+          cadence: 'Weekly staging demos',
+          commitment: '4–14 weeks'
+        },
+        dedicated: {
+          title: 'Dedicated Engineering Team',
+          label: 'Dedicated Team',
+          desc: 'Embed 1–3 senior full-stack, mobile, or cloud engineers directly into your Slack, Linear, and GitHub workflows for continuous product delivery.',
+          bestFor: 'Scaling product roadmaps',
+          billing: 'Monthly per engineer',
+          cadence: 'Daily async + weekly sprint',
+          commitment: 'Rolling monthly'
+        },
+        retainer: {
+          title: 'Technical & Design Retainer',
+          label: 'Technical Retainer',
+          desc: 'Reserved monthly engineering capacity for ongoing feature iterations, performance tuning, dependency upgrades, and architecture reviews.',
+          bestFor: 'Post-launch & audits',
+          billing: 'Monthly hours block',
+          cadence: 'Bi-weekly check-ins',
+          commitment: 'Quarterly or monthly'
+        }
+      };
+
+      // --- Data: Tech Stack ---
+      const STACK = [
+        { cat: 'Frontend', name: 'React & Next.js', note: 'SSR, App Router, SPA dashboards' },
+        { cat: 'Frontend', name: 'TypeScript', note: 'End-to-end type safety' },
+        { cat: 'Frontend', name: 'Tailwind & CSS Tokens', note: 'Accessible design systems' },
+        { cat: 'Backend', name: 'Node.js & Express / Nest', note: 'REST & GraphQL APIs' },
+        { cat: 'Backend', name: 'Go (Golang)', note: 'High-throughput services & CLIs' },
+        { cat: 'Backend', name: 'Python & FastAPI', note: 'Data APIs & AI backends' },
+        { cat: 'Backend', name: 'PostgreSQL & Redis', note: 'Relational data, caching & queues' },
+        { cat: 'Mobile', name: 'React Native', note: 'Cross-platform iOS & Android' },
+        { cat: 'Mobile', name: 'Flutter', note: 'High-FPS custom mobile UI' },
+        { cat: 'Cloud & DevOps', name: 'AWS & Google Cloud', note: 'Scalable production hosting' },
+        { cat: 'Cloud & DevOps', name: 'Docker & GitHub Actions', note: 'Reproducible CI/CD pipelines' },
+        { cat: 'Data & AI', name: 'LLM & Workflow APIs', note: 'RAG, structured extraction, agents' }
+      ];
+
+      // --- Toast Helper ---
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+      }
+
+      // --- Copy Helper with execCommand fallback ---
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg);
+          }).catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('Copy failed — please copy manually: ' + text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      // --- Mobile Menu ---
+      const mobileToggle = document.getElementById('mobileMenuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('open', open);
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        mobileToggle.setAttribute('aria-expanded', String(open));
+        mobileToggle.textContent = open ? 'Close' : 'Menu';
+      }
+      mobileToggle.addEventListener('click', () => {
+        setMobileMenu(!mobileMenu.classList.contains('open'));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // --- Sticky Topbar Scroll State ---
+      const topbar = document.getElementById('topbar');
+      function updateTopbar() {
+        const threshold = window.innerWidth <= 1080 ? 10 : Math.max(80, window.innerHeight * 0.14);
+        topbar.classList.toggle('scrolled', window.scrollY > threshold);
+      }
+      window.addEventListener('scroll', updateTopbar, { passive: true });
+      window.addEventListener('resize', updateTopbar, { passive: true });
+      updateTopbar();
+
+      // --- Hero Focus Square Grid Toggle ---
+      const gridToggleBtn = document.getElementById('gridToggleBtn');
+      const heroPanel = document.getElementById('heroHalftonePanel');
+      const heroCoord = document.getElementById('heroCoord');
+      gridToggleBtn.addEventListener('click', () => {
+        const active = heroPanel.classList.toggle('show-grid');
+        gridToggleBtn.setAttribute('aria-pressed', String(active));
+        heroCoord.innerHTML = active ? 'grid: 40px on &middot; v1.0' : 'sys: online &middot; v1.0';
+        showToast(active ? '40px structural grid enabled' : 'Structural grid hidden');
+      });
+
+      // --- Copy Email Buttons ---
+      const heroCopyBtn = document.getElementById('heroCopyBtn');
+      const heroCopyBadge = document.getElementById('heroCopyBadge');
+      if (heroCopyBtn) {
+        heroCopyBtn.addEventListener('click', () => {
+          const email = heroCopyBtn.getAttribute('data-email') || CONTACT_EMAIL;
+          copyText(email, 'Copied ' + email);
+          heroCopyBtn.classList.add('copied');
+          if (heroCopyBadge) heroCopyBadge.textContent = 'Copied';
+          setTimeout(() => {
+            heroCopyBtn.classList.remove('copied');
+            if (heroCopyBadge) heroCopyBadge.textContent = 'Copy';
+          }, 2000);
+        });
+      }
+      const contactCopyBtn = document.getElementById('contactCopyEmail');
+      if (contactCopyBtn) {
+        contactCopyBtn.addEventListener('click', () => {
+          const email = contactCopyBtn.getAttribute('data-email') || CONTACT_EMAIL;
+          copyText(email, 'Copied ' + email);
+        });
+      }
+
+      // --- Services "Scope this" Buttons ---
+      document.querySelectorAll('[data-scope-service]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const service = btn.getAttribute('data-scope-service');
+          const select = document.getElementById('projectType');
+          if (select && service) select.value = service;
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('clientName').focus();
+          showToast('Pre-selected: ' + service);
+        });
+      });
+
+      // --- Render Work Cards & Filtering ---
+      const workGrid = document.getElementById('workGrid');
+      const workCount = document.getElementById('workCount');
+      let activeWorkFilter = 'all';
+
+      function renderWork() {
+        const filtered = activeWorkFilter === 'all'
+          ? PROJECTS
+          : PROJECTS.filter((p) => p.category === activeWorkFilter);
+        workCount.textContent = 'Showing ' + filtered.length + ' of ' + PROJECTS.length;
+        workGrid.innerHTML = '';
+
+        filtered.forEach((p) => {
+          const card = document.createElement('article');
+          card.className = 'work-card';
+          card.setAttribute('tabindex', '0');
+          card.setAttribute('role', 'button');
+          card.setAttribute('aria-label', 'Inspect case study: ' + p.title);
+          card.innerHTML = `
+            <div class="work-thumb">
+              <img src="${p.image}" alt="${p.title} visual" loading="lazy" />
+              <span class="work-badge">${p.tag}</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta-line">
+                <span>${p.index} / ${p.category}</span>
+                <span>${p.metric}</span>
+              </div>
+              <h3 class="work-title">${p.title}</h3>
+              <p class="work-summary">${p.summary}</p>
+              <div class="work-footer">
+                <span class="work-stack">${p.stack}</span>
+                <span class="work-open">Inspect &rarr;</span>
+              </div>
+            </div>
+          `;
+          card.addEventListener('click', () => openProjectModal(p));
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openProjectModal(p);
+            }
+          });
+          workGrid.appendChild(card);
+        });
+      }
+
+      document.getElementById('workFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        activeWorkFilter = btn.getAttribute('data-filter');
+        document.querySelectorAll('#workFilters .filter-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        renderWork();
+      });
+
+      // --- Project Modal ---
+      const projectModal = document.getElementById('projectModal');
+      let currentModalProject = null;
+
+      function openProjectModal(p) {
+        currentModalProject = p;
+        document.getElementById('modalMeta').textContent = p.index + ' / ' + p.category + ' · ' + p.tag;
+        document.getElementById('modalTitle').textContent = p.title;
+        const img = document.getElementById('modalImage');
+        img.src = p.image;
+        img.alt = p.title + ' artwork';
+        document.getElementById('modalProblem').textContent = p.problem;
+        document.getElementById('modalSolution').textContent = p.solution;
+        document.getElementById('modalStack').textContent = p.stack;
+        document.getElementById('modalDeliverables').textContent = p.deliverables;
+        document.getElementById('modalOutcome').textContent = p.outcome;
+        projectModal.classList.add('open');
+        projectModal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeProjectModal() {
+        projectModal.classList.remove('open');
+        projectModal.setAttribute('aria-hidden', 'true');
+      }
+
+      document.getElementById('closeProjectModal').addEventListener('click', closeProjectModal);
+      projectModal.addEventListener('click', (e) => {
+        if (e.target === projectModal) closeProjectModal();
+      });
+
+      document.getElementById('modalStartSimilar').addEventListener('click', () => {
+        if (currentModalProject) {
+          document.getElementById('projectType').value = currentModalProject.serviceMatch;
+          const brief = document.getElementById('projectBrief');
+          if (!brief.value.trim()) {
+            brief.value = 'Interested in building a system similar to: ' + currentModalProject.title + ' (' + currentModalProject.category + '). ';
+          }
+        }
+        closeProjectModal();
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('clientName').focus();
+      });
+
+      // --- Process Phases ---
+      const phaseList = document.getElementById('phaseList');
+      const phaseDetail = document.getElementById('phaseDetail');
+      let activePhaseIdx = 0;
+
+      function renderProcess() {
+        phaseList.innerHTML = '';
+        PHASES.forEach((ph, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'phase-btn' + (idx === activePhaseIdx ? ' active' : '');
+          btn.innerHTML = `
+            <span class="phase-btn-left">
+              <span class="phase-num">${ph.num}</span>
+              <span class="phase-name">${ph.name}</span>
+            </span>
+            <span class="phase-dur">${ph.duration}</span>
+          `;
+          btn.addEventListener('click', () => {
+            activePhaseIdx = idx;
+            renderProcess();
+          });
+          phaseList.appendChild(btn);
+        });
+
+        const cur = PHASES[activePhaseIdx];
+        phaseDetail.innerHTML = `
+          <div>
+            <div class="phase-detail-tag">Phase ${cur.num} &middot; ${cur.duration}</div>
+            <h3 class="phase-detail-title">${cur.name}</h3>
+            <p class="phase-detail-copy">${cur.summary}</p>
+          </div>
+          <div>
+            <div class="mono" style="font-size:0.7rem; color:var(--dark-muted); text-transform:uppercase;">Concrete Deliverables</div>
+            <ul class="deliverable-list">
+              ${cur.deliverables.map((d) => `<li>${d}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      // --- Engagement Models ---
+      const engagementBody = document.getElementById('engagementBody');
+      let activeEngagement = 'fixed';
+
+      function renderEngagement() {
+        const m = ENGAGEMENTS[activeEngagement];
+        engagementBody.innerHTML = `
+          <div>
+            <h4 style="font-family:var(--font-display); font-size:1.25rem; margin-bottom:10px;">${m.title}</h4>
+            <p style="color:var(--dark-muted); font-size:0.92rem; line-height:1.6; max-width:54ch;">${m.desc}</p>
+            <div style="margin-top:20px;">
+              <button type="button" class="btn btn-dark-primary btn-sm" id="selectEngagementBtn">Select ${m.label} &rarr;</button>
+            </div>
+          </div>
+          <div class="engagement-specs">
+            <div class="spec-tile"><div class="spec-tile-label">Best For</div><div class="spec-tile-val">${m.bestFor}</div></div>
+            <div class="spec-tile"><div class="spec-tile-label">Billing</div><div class="spec-tile-val">${m.billing}</div></div>
+            <div class="spec-tile"><div class="spec-tile-label">Cadence</div><div class="spec-tile-val">${m.cadence}</div></div>
+            <div class="spec-tile"><div class="spec-tile-label">Typical Horizon</div><div class="spec-tile-val">${m.commitment}</div></div>
+          </div>
+        `;
+        document.getElementById('selectEngagementBtn').addEventListener('click', () => {
+          document.getElementById('engagementModel').value = m.label;
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('clientName').focus();
+          showToast('Selected: ' + m.label);
+        });
+      }
+
+      document.getElementById('engagementTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.dark-tab');
+        if (!btn) return;
+        activeEngagement = btn.getAttribute('data-model');
+        document.querySelectorAll('#engagementTabs .dark-tab').forEach((b) => b.classList.toggle('active', b === btn));
+        renderEngagement();
+      });
+
+      // --- Tech Stack Filtering ---
+      const stackGrid = document.getElementById('stackGrid');
+      let activeStackFilter = 'all';
+
+      function renderStack() {
+        const list = activeStackFilter === 'all'
+          ? STACK
+          : STACK.filter((item) => item.cat === activeStackFilter);
+        stackGrid.innerHTML = list.map((item) => `
+          <div class="stack-item">
+            <div class="stack-cat">${item.cat}</div>
+            <div class="stack-name">${item.name}</div>
+            <div class="stack-note">${item.note}</div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('stackFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.dark-tab');
+        if (!btn) return;
+        activeStackFilter = btn.getAttribute('data-stack');
+        document.querySelectorAll('#stackFilters .dark-tab').forEach((b) => b.classList.toggle('active', b === btn));
+        renderStack();
+      });
+
+      // --- Discovery Call Modal ---
+      const callModal = document.getElementById('callModal');
+      document.getElementById('openCallModalBtn').addEventListener('click', () => {
+        callModal.classList.add('open');
+        callModal.setAttribute('aria-hidden', 'false');
+      });
+      function closeCallModal() {
+        callModal.classList.remove('open');
+        callModal.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('closeCallModal').addEventListener('click', closeCallModal);
+      callModal.addEventListener('click', (e) => {
+        if (e.target === callModal) closeCallModal();
+      });
+      document.getElementById('callSlots').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-slot]');
+        if (!btn) return;
+        const slot = btn.getAttribute('data-slot');
+        const brief = document.getElementById('projectBrief');
+        brief.value = '[Preferred 30-min call window: ' + slot + ']\n' + brief.value;
+        closeCallModal();
+        document.getElementById('clientName').focus();
+        showToast('Added call preference to your brief');
+      });
+
+      // --- Legal Modal ---
+      const legalModal = document.getElementById('legalModal');
+      const legalContent = {
+        privacy: {
+          title: 'Privacy Policy',
+          paragraphs: [
+            'wrasser. collects only the contact and project details you voluntarily submit through our inquiry form or email correspondence.',
+            'Information you share is used solely to respond to your inquiry, scope potential engagements, and communicate about active projects. We never sell or rent client data to third parties.',
+            'To request deletion of any inquiry records, email thewrasser@gmail.com.'
+          ]
+        },
+        terms: {
+          title: 'Terms of Service',
+          paragraphs: [
+            'All software engineering services, deliverables, intellectual property transfer, and payment milestones are governed by a signed Master Services Agreement (MSA) and Statement of Work (SOW) between wrasser. and the client.',
+            'Content on this website is provided for informational purposes and does not constitute a binding commercial offer until confirmed in a written proposal.'
+          ]
+        }
+      };
+
+      function closeLegalModal() {
+        legalModal.classList.remove('open');
+        legalModal.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('closeLegalModal').addEventListener('click', closeLegalModal);
+      legalModal.addEventListener('click', (e) => {
+        if (e.target === legalModal) closeLegalModal();
+      });
+      document.querySelectorAll('[data-legal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-legal');
+          const data = legalContent[key];
+          if (!data) return;
+          document.getElementById('legalModalTitle').textContent = data.title;
+          document.getElementById('legalModalBody').innerHTML = data.paragraphs.map((p) => `<p>${p}</p>`).join('');
+          legalModal.classList.add('open');
+          legalModal.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      // --- Esc key closes any open modal or mobile menu ---
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeProjectModal();
+          closeCallModal();
+          closeLegalModal();
+          setMobileMenu(false);
+        }
+      });
+
+      // --- Production-Ready Contact Form ---
+      const contactForm = document.getElementById('contactForm');
+      const formStatus = document.getElementById('formStatus');
+      const submitBtn = document.getElementById('submitBtn');
+
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('clientName').value.trim();
+        const email = document.getElementById('clientEmail').value.trim();
+        const projectType = document.getElementById('projectType').value;
+        const engagementModel = document.getElementById('engagementModel').value;
+        const budget = document.getElementById('budgetRange').value;
+        const timeline = document.getElementById('timeline').value;
+        const brief = document.getElementById('projectBrief').value.trim();
+
+        if (!name) {
+          showToast('Please enter your name.');
+          document.getElementById('clientName').focus();
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showToast('Please enter a valid work email.');
+          document.getElementById('clientEmail').focus();
+          return;
+        }
+        if (brief.length < 10) {
+          showToast('Please include a brief description (10+ characters).');
+          document.getElementById('projectBrief').focus();
+          return;
+        }
+
+        const formattedBrief = [
+          'Name: ' + name,
+          'Email: ' + email,
+          'Project Type: ' + projectType,
+          'Engagement Model: ' + engagementModel,
+          'Estimated Budget: ' + budget,
+          'Target Timeline: ' + timeline,
+          '',
+          'Brief:',
+          brief
+        ].join('\n');
+
+        const mailtoHref = 'mailto:' + CONTACT_EMAIL +
+          '?subject=' + encodeURIComponent('Project Inquiry: ' + projectType + ' — ' + name) +
+          '&body=' + encodeURIComponent(formattedBrief);
+
+        if (FORM_ENDPOINT) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+          try {
+            const res = await fetch(FORM_ENDPOINT, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify({ name, email, projectType, engagementModel, budget, timeline, brief })
+            });
+            if (!res.ok) throw new Error('Submission failed');
+            formStatus.innerHTML = `
+              <strong>Inquiry sent — thank you, ${name}.</strong>
+              <p style="margin-top:6px; color:var(--ink-muted);">We've received your ${projectType} brief and will reply to ${email} within 1 business day.</p>
+            `;
+            formStatus.classList.add('show');
+            contactForm.reset();
+            showToast('Project inquiry sent');
+          } catch (err) {
+            formStatus.innerHTML = `
+              <strong>Could not reach the form endpoint automatically.</strong>
+              <p style="margin-top:6px; color:var(--ink-muted);">Send your formatted brief directly via email or copy it below.</p>
+              <div class="form-status-actions">
+                <a href="${mailtoHref}" class="btn btn-primary btn-sm">Open in Email Client</a>
+                <button type="button" class="btn btn-secondary btn-sm" id="copyBriefBtn">Copy Formatted Brief</button>
+              </div>
+            `;
+            formStatus.classList.add('show');
+            document.getElementById('copyBriefBtn').addEventListener('click', () => copyText(formattedBrief, 'Formatted brief copied'));
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Send Project Inquiry &rarr;';
+          }
+          return;
+        }
+
+        // Default ready-to-send fallback when FORM_ENDPOINT is not yet set
+        formStatus.innerHTML = `
+          <strong>Brief formatted for ${name}.</strong>
+          <p style="margin-top:6px; color:var(--ink-muted);">Click below to send via your email client to <strong>${CONTACT_EMAIL}</strong>, or copy the structured brief. (To enable instant one-click submissions, set <code>FORM_ENDPOINT</code> in the page script.)</p>
+          <div class="form-status-actions">
+            <a href="${mailtoHref}" class="btn btn-primary btn-sm">Open in Email Client &rarr;</a>
+            <button type="button" class="btn btn-secondary btn-sm" id="copyBriefBtn">Copy Formatted Brief</button>
+          </div>
+        `;
+        formStatus.classList.add('show');
+        document.getElementById('copyBriefBtn').addEventListener('click', () => copyText(formattedBrief, 'Formatted brief copied'));
+        showToast('Brief ready to send');
+      });
+
+      // --- Initial Render ---
+      renderWork();
+      renderProcess();
+      renderEngagement();
+      renderStack();
+    })();
+  </script>
 </body>
 </html>
